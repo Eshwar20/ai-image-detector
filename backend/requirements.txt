@@ -1,0 +1,14 @@
+torch==2.0.0
+torchvision==0.15.0
+fastapi==0.104.1
+uvicorn==0.24.0
+pillow==10.0.0
+opencv-python==4.8.0
+scikit-image==0.21.0
+numpy==1.24.0
+scipy==1.11.0
+python-multipart==0.0.6
+piexif==0.0.15
+pillow-heif==0.0.2
+python-cors==0.0.6
+tqdm==4.66.0
